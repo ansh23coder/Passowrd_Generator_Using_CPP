@@ -10,6 +10,7 @@ string getPassword(int length){
     int charSize = characters.size();
     srand(time(0));
     int randomIndex;
+    
     for(int i=0 ; i<length ; i++){
         randomIndex = rand() % charSize;
         Password = Password + characters[randomIndex];
