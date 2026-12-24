@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/script.js" defer></script>
+</head>
+<body>
+
+<main class="container">
+
+    <h1>Password Generator</h1>
+    <p>Create a secure, personalized password.</p>
+
+    <div class="output">
+        <input type="password" id="password" readonly
+               autocomplete="off" placeholder="Your password">
+
+        <button id="toggle">Show</button>
+        <button id="copy">Copy</button>
+    </div>
+
+    <div class="length-section">
+        <label for="length">Password Length</label>
+        <strong id="lengthValue">16</strong>
+    </div>
+
+    <input type="range" id="length" min="8" max="128" value="16">
+
+    <div class="options">
+        <label>
+            <input type="checkbox" id="uppercase" checked>
+            Uppercase (A-Z)
+        </label>
+
+        <label>
+            <input type="checkbox" id="lowercase" checked>
+            Lowercase (a-z)
+        </label>
+
+        <label>
+            <input type="checkbox" id="digits" checked>
+            Numbers (0-9)
+        </label>
+
+        <label>
+            <input type="checkbox" id="symbols" checked>
+            Special characters (!@#$)
+        </label>
+
+        <label>
+            <input type="checkbox" id="exclude_ambiguous">
+            Exclude ambiguous characters
+        </label>
+    </div>
+
+    <button id="generate">Generate Password</button>
+
+    <p id="message" role="status"></p>
+
+</main>
+
+</body>
+</html>

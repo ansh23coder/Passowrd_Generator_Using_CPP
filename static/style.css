@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #09090b;
+    color: #fafafa;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    background: #18181b;
+    padding: 32px;
+    border: 1px solid #303036;
+    border-radius: 20px;
+}
+
+h1 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+p {
+    color: #a1a1aa;
+    font-size: 14px;
+}
+
+.output {
+    display: flex;
+    gap: 8px;
+    margin: 26px 0;
+}
+
+#password {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    background: #09090b;
+    color: #fafafa;
+    border: 1px solid #3f3f46;
+    border-radius: 10px;
+    font-family: monospace;
+    font-size: 16px;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    background: #303036;
+    color: white;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #45454d;
+}
+
+.length-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+#lengthValue {
+    color: #a78bfa;
+}
+
+#length {
+    width: 100%;
+    accent-color: #8b5cf6;
+    margin-bottom: 25px;
+}
+
+.options {
+    display: grid;
+    gap: 18px;
+    margin-bottom: 26px;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #8b5cf6;
+}
+
+#generate {
+    width: 100%;
+    background: #7c3aed;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+#generate:hover {
+    background: #6d28d9;
+}
+
+#generate:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+#message {
+    text-align: center;
+    min-height: 20px;
+    margin-top: 15px;
+}
